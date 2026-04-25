@@ -1,0 +1,163 @@
+{
+  "destinations": [
+    {
+      "name": "Bali",
+      "country": "Indonesia",
+      "description": "A tropical paradise known for its beaches, rice terraces, temples, and vibrant culture. Bali offers a perfect blend of relaxation and adventure.",
+      "attractions": "Ubud Rice Terraces, Tirta Empul Temple, Kuta Beach, Mount Batur, Tegallalang Rice Fields, Tanah Lot Temple",
+      "best_season": "April to October",
+      "latitude": -8.6705,
+      "longitude": 115.2126,
+      "image_url": "https://images.unsplash.com/photo-1537225228614-b4fad34a0b60?w=500"
+    },
+    {
+      "name": "Paris",
+      "country": "France",
+      "description": "The City of Light is famous for its iconic landmarks, world-class museums, exquisite cuisine, and romantic atmosphere.",
+      "attractions": "Eiffel Tower, Louvre Museum, Notre-Dame Cathedral, Champs-Élysées, Montmartre, Arc de Triomphe",
+      "best_season": "April to June, September to October",
+      "latitude": 48.8566,
+      "longitude": 2.3522,
+      "image_url": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=500"
+    },
+    {
+      "name": "Tokyo",
+      "country": "Japan",
+      "description": "A dynamic metropolis blending ancient traditions with cutting-edge technology. Tokyo offers incredible food, shopping, and cultural experiences.",
+      "attractions": "Senso-ji Temple, Shibuya Crossing, Meiji Shrine, Tsukiji Fish Market, teamLab Borderless, Mount Fuji",
+      "best_season": "March to May, September to November",
+      "latitude": 35.6762,
+      "longitude": 139.6503,
+      "image_url": "https://images.unsplash.com/photo-1540959375944-7049f642d455?w=500"
+    },
+    {
+      "name": "New York City",
+      "country": "United States",
+      "description": "The city that never sleeps offers world-class museums, Broadway shows, iconic landmarks, and endless entertainment options.",
+      "attractions": "Statue of Liberty, Central Park, Times Square, Empire State Building, Brooklyn Bridge, MoMA",
+      "best_season": "May to September, October to November",
+      "latitude": 40.7128,
+      "longitude": -74.0060,
+      "image_url": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=500"
+    },
+    {
+      "name": "Dubai",
+      "country": "United Arab Emirates",
+      "description": "A modern oasis featuring luxury shopping, stunning architecture, beautiful beaches, and world-class resorts in the desert.",
+      "attractions": "Burj Khalifa, Dubai Mall, Palm Jumeirah, Desert Safari, Dubai Marina, Gold Souk",
+      "best_season": "November to March",
+      "latitude": 25.2048,
+      "longitude": 55.2708,
+      "image_url": "https://images.unsplash.com/photo-1512453475888-48588b1da4d4?w=500"
+    }
+  ],
+  "tours": [
+    {
+      "title": "Ubud Cultural Experience",
+      "destination_id": 1,
+      "description": "Immerse yourself in Balinese culture with temple visits, traditional dance performances, and local cuisine.",
+      "duration_days": 3,
+      "price": 299,
+      "difficulty_level": "Easy",
+      "included_activities": "Temple tours, Traditional dance show, Balinese cooking class, Spa treatment",
+      "max_participants": 15
+    },
+    {
+      "title": "Mount Batur Sunrise Trek",
+      "destination_id": 1,
+      "description": "Hike to the summit of an active volcano to witness a spectacular sunrise over Bali.",
+      "duration_days": 1,
+      "price": 79,
+      "difficulty_level": "Moderate",
+      "included_activities": "Pre-dawn hike, Sunrise viewing, Traditional breakfast, Volcano views",
+      "max_participants": 20
+    },
+    {
+      "title": "Parisian Grand Tour",
+      "destination_id": 2,
+      "description": "Experience the best of Paris including iconic landmarks, museums, and authentic French cuisine.",
+      "duration_days": 5,
+      "price": 1299,
+      "difficulty_level": "Easy",
+      "included_activities": "Eiffel Tower, Louvre Museum, Seine River Cruise, French Cooking Class, Hotel accommodations",
+      "max_participants": 25
+    },
+    {
+      "title": "Tokyo Anime & Culture Tour",
+      "destination_id": 3,
+      "description": "Explore anime hotspots, traditional temples, cutting-edge technology, and vibrant neighborhoods.",
+      "duration_days": 4,
+      "price": 899,
+      "difficulty_level": "Easy",
+      "included_activities": "Anime museum, Shrine visits, Shibuya crossing, Robot restaurant, Karaoke night",
+      "max_participants": 20
+    },
+    {
+      "title": "New York City Explorer",
+      "destination_id": 4,
+      "description": "Classic NYC experience with Broadway show, museum visits, and iconic landmarks.",
+      "duration_days": 3,
+      "price": 649,
+      "difficulty_level": "Easy",
+      "included_activities": "Broadway show, Statue of Liberty, Central Park, MoMA museum, NYC subway tour",
+      "max_participants": 30
+    },
+    {
+      "title": "Dubai Luxury Experience",
+      "destination_id": 5,
+      "description": "Enjoy luxury shopping, desert safari, and world-class resort amenities.",
+      "duration_days": 3,
+      "price": 1599,
+      "difficulty_level": "Easy",
+      "included_activities": "Desert safari, Burj Khalifa visit, Gold Souk shopping, Beach club, Luxury dining",
+      "max_participants": 20
+    }
+  ],
+  "hotels": [
+    {
+      "name": "Ubud Luxury Resort",
+      "destination_id": 1,
+      "description": "Five-star resort nestled in the heart of Ubud with traditional Balinese architecture and modern amenities.",
+      "rating": 4.8,
+      "price_per_night": 250,
+      "amenities": "Infinity pool, Spa, Fine dining restaurant, WiFi, Air conditioning, Room service",
+      "contact": "+62-361-978-888"
+    },
+    {
+      "name": "Eiffel Tower Budget Hotel",
+      "destination_id": 2,
+      "description": "Charming 3-star hotel within walking distance of the Eiffel Tower and major attractions.",
+      "rating": 4.2,
+      "price_per_night": 120,
+      "amenities": "WiFi, Breakfast included, 24-hour reception, Elevator, Safe",
+      "contact": "+33-1-45-66-88-77"
+    },
+    {
+      "name": "Shibuya Premium Hotel",
+      "destination_id": 3,
+      "description": "Modern luxury hotel in the heart of Shibuya with contemporary design and exceptional service.",
+      "rating": 4.7,
+      "price_per_night": 280,
+      "amenities": "Rooftop bar, Fitness center, Business center, Restaurant, Room service",
+      "contact": "+81-3-xxxx-xxxx"
+    },
+    {
+      "name": "Manhattan Central Suites",
+      "destination_id": 4,
+      "description": "Premium hotel in Midtown Manhattan with stunning city views and convenient location.",
+      "rating": 4.6,
+      "price_per_night": 350,
+      "amenities": "City views, Fitness center, Business center, Restaurant, Bar",
+      "contact": "1-212-xxx-xxxx"
+    },
+    {
+      "name": "Burj Khalifa Luxury Hotel",
+      "destination_id": 5,
+      "description": "Ultra-luxury 7-star hotel with world-class amenities and stunning views of Dubai.",
+      "rating": 4.9,
+      "price_per_night": 800,
+      "amenities": "Michelin-star restaurants, Spa, Private beach, Concierge, Luxury suites",
+      "contact": "+971-4-888-3888"
+    }
+  ]
+}
